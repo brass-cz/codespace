@@ -1,0 +1,17 @@
+{
+  "name": "Brass",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "onCreateCommand": "sh /workspaces/${localWorkspaceFolderBasename}/.devcontainer/setup.sh",
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}/project",
+  "containerEnv": {
+    "BRASS_VERSION": "latest"
+  },
+  "remoteEnv": {
+    "PATH": "/home/vscode/.brass/bin:${containerEnv:PATH}"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["cordx56.brass-extension"]
+    }
+  }
+}
