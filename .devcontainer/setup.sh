@@ -16,7 +16,3 @@ for rc in "$HOME/.bashrc" "$HOME/.zshrc"; do
         echo 'export PATH="$HOME/.brass/bin:$PATH"' >> "$rc"
     fi
 done
-
-# generate the starter package; skip on container rebuild
-rm -rf "$repo_root/project"
-(cd "$repo_root" && czpm new project)

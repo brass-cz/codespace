@@ -12,7 +12,7 @@ When a Codespace starts, the following are set up automatically:
 
 ## Usage
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/cordx56/brass-code-space)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/brass-cz/codespace)
 
 1. Create a Codespace from the badge above
    (or copy the repository as your own via "Use this template")

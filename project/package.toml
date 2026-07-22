@@ -1,0 +1,9 @@
+[package]
+name = "project"
+authors = ""
+license = "MIT"
+
+[dependencies]
+# mylib = { git = "https://github.com/user/mylib", rev = "<rev>" }
+# mylib = { path = "../mylib" }
+# mylib = { tarball = "http:///github.com/...", hash = "<hash>" }
